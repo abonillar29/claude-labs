@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "postToolUse": {
+      "Write": {
+        "command": "npx eslint --fix $FILE",
+        "timeout": 10000
+      }
+    },
+    "stop": {
+      "command": "git status",
+      "showOutput": true
+    }
+  }
+}

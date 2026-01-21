@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "github": {
+      "type": "npm",
+      "package": "@anthropic/mcp-github",
+      "env": {
+        "GITHUB_TOKEN": "${GITHUB_TOKEN}"
+      }
+    },
+    "postgres": {
+      "type": "npm", 
+      "package": "@anthropic/mcp-postgres",
+      "env": {
+        "DATABASE_URL": "${DATABASE_URL}"
+      }
+    },
+    "slack": {
+      "type": "url",
+      "url": "https://mcp.slack.com/sse"
+    }
+  }
+}
+
+

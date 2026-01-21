@@ -1,0 +1,13 @@
+{
+  "name": "demo-calculadora",
+  "version": "1.0.0",
+  "description": "Proyecto demo para aprender Claude Code",
+  "type": "module",
+  "main": "src/calculadora.js",
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
